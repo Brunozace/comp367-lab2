@@ -1,7 +1,14 @@
+<%@ page import=\"java.time.LocalTime\" %>
+<%
+    String name = \"Bruno\"; // update to preferred name if needed
+    LocalTime now = LocalTime.now();
+    boolean isMorning = now.isBefore(LocalTime.NOON);
+    String greeting = isMorning ? \"Good morning\" : \"Good afternoon\";
+%>
 <!DOCTYPE html>
-<html lang="en">
+<html lang=\"en\">
 <head>
-    <meta charset="UTF-8">
+    <meta charset=\"UTF-8\">
     <title>COMP367 Greeting</title>
     <style>
         body { font-family: Arial, sans-serif; margin: 3rem; background: #f5f7fa; color: #1f2937; }
@@ -11,9 +18,9 @@
     </style>
 </head>
 <body>
-<div class="card">
-    <h1>Welcome to COMP367</h1>
-    <p>This is the starter page for the lab Maven web app.</p>
+<div class=\"card\">
+    <h1><%= greeting %>, <%= name %>, Welcome to COMP367</h1>
+    <p>The message updates automatically based on the current server time.</p>
 </div>
 </body>
 </html>
