@@ -1,10 +1,3 @@
-<%@ page import="java.time.LocalTime" %>
-<%
-    String name = "Bruno"; // update to preferred name if needed
-    LocalTime now = LocalTime.now();
-    boolean isMorning = now.isBefore(LocalTime.NOON);
-    String greeting = isMorning ? "Good morning" : "Good afternoon";
-%>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,8 +12,8 @@
 </head>
 <body>
 <div class="card">
-    <h1><%= greeting %>, <%= name %>, Welcome to COMP367</h1>
-    <p>The message updates automatically based on the current server time.</p>
+    <h1>Welcome to COMP367</h1>
+    <p>This is the starter page for the lab Maven web app.</p>
 </div>
 </body>
 </html>
